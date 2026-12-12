@@ -1,0 +1,78 @@
+
+body {
+    margin: 8px;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+    margin-bottom: 3px;
+}
+
+.toolbar button {
+    min-width: 26px;
+    height: 23px;
+    padding: 1px 6px;
+    cursor: pointer;
+    background: #f7f7f7;
+    border: 1px solid #777;
+    font-size: 14px;
+}
+
+.toolbar button:hover {
+    background: #e5e5e5;
+}
+
+.toolbar button.active {
+    background: #d8e8ff;
+    border-color: #477dbb;
+}
+
+#textColor {
+    width: 49px;
+    height: 25px;
+    cursor: pointer;
+}
+
+select {
+    height: 23px;
+    font-size: 14px;
+}
+
+#fontSize {
+    width: 42px;
+}
+
+#fontFamily {
+    width: 145px;
+}
+
+#editor {
+    width: 180px;
+    height: 30px;
+    min-width: 100px;
+    min-height: 30px;
+    padding: 3px;
+
+    border: 1px solid #888;
+    outline: none;
+
+    font: 12px Arial, sans-serif;
+
+    resize: both;
+    overflow: auto;
+    overflow-wrap: anywhere;
+}
+
+#editor:empty::before {
+    content: "Введите текст...";
+    color: #777;
+}
+
+#editor:focus {
+    border-color: #555;
+}
